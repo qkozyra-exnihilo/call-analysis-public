@@ -1,0 +1,19 @@
+# API keys / secrets
+*_api_key.txt
+*.rtf
+.env
+
+# Real data — never commit call exports or generated reports from real data.
+# (The synthetic demo_calls.csv / demo_report.html are safe and committed explicitly.)
+*.csv
+*.classified.csv
+*.html
+!demo_calls.csv
+!demo_report.html
+
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
